@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16.703 -16.703 437.599 167.031" width="875" height="334" role="img" aria-label="Bilink horizontal logo wordmark tagline dark">
+  <title>Bilink horizontal logo wordmark tagline dark</title>
+  <g transform="translate(-14.354 -11.395) scale(1.103)">
+    <circle cx="27.019" cy="69.284" r="14" fill="#E8B339"/>
+      <circle cx="62.718" cy="70.353" r="11.2" fill="#D97843"/>
+      <circle cx="77.578" cy="26.86" r="8.96" fill="#C84432"/>
+  </g>
+  <svg x="131.248" y="0" width="272.945" height="85.531" viewBox="0 0 5077.2 1591" overflow="visible">
+    <title>Bilink wordmark vector outline</title>
+      <desc>Inter 700 lowercase bilink wordmark converted with fontTools SVGPathPen and -0.02em letter spacing. The two i dot contours are separated and colored for brand preview use.</desc>
+      <metadata>{&quot;font&quot;:&quot;Inter&quot;,&quot;text&quot;:&quot;bilink&quot;,&quot;unitsPerEm&quot;:2048,&quot;trackingEm&quot;:-0.02,&quot;source&quot;:&quot;@fontsource/inter&quot;,&quot;outlineTool&quot;:&quot;fontTools.svgPathPen&quot;,&quot;fillRule&quot;:&quot;nonzero&quot;}</metadata>
+      <g transform="matrix(1 0 0 -1 -128 1572)">
+        <path data-role="letter" data-char="b" data-index="0" fill="#F1F1F1" d="M754 -19Q663 -19 600.0 12.0Q537 43 497.5 88.5Q458 134 437 179H423V0H128V1490H428V930H437Q458 974 496.5 1021.0Q535 1068 598.0 1100.0Q661 1132 756 1132Q880 1132 983.0 1068.0Q1086 1004 1147.5 876.0Q1209 748 1209 557Q1209 371 1149.0 242.5Q1089 114 986.0 47.5Q883 -19 754 -19ZM662 222Q740 222 793.5 265.0Q847 308 874.5 384.0Q902 460 902 558Q902 656 874.5 731.0Q847 806 794.0 849.0Q741 892 662 892Q585 892 531.0 850.5Q477 809 449.0 734.5Q421 660 421 558Q421 457 449.5 381.5Q478 306 532.0 264.0Q586 222 662 222Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 1122.04 1572)">
+        <path data-role="letter" data-char="i" data-index="1" data-contour="0" fill="#F1F1F1" d="M128 0V1118H428V0Z"/>
+        <path data-role="i-dot" data-char="i" data-index="1" data-contour="1" fill="#E8B339" d="M278 1264Q210 1264 162.0 1309.0Q114 1354 114 1418Q114 1482 162.0 1527.0Q210 1572 278 1572Q346 1572 394.5 1527.5Q443 1483 443 1418Q443 1354 394.5 1309.0Q346 1264 278 1264Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 1636.08 1572)">
+        <path data-role="letter" data-char="l" data-index="2" fill="#F1F1F1" d="M428 1490V0H128V1490Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 2150.12 1572)">
+        <path data-role="letter" data-char="i" data-index="3" data-contour="0" fill="#F1F1F1" d="M128 0V1118H428V0Z"/>
+        <path data-role="i-dot" data-char="i" data-index="3" data-contour="1" fill="#D97843" d="M278 1264Q210 1264 162.0 1309.0Q114 1354 114 1418Q114 1482 162.0 1527.0Q210 1572 278 1572Q346 1572 394.5 1527.5Q443 1483 443 1418Q443 1354 394.5 1309.0Q346 1264 278 1264Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 2664.16 1572)">
+        <path data-role="letter" data-char="n" data-index="4" fill="#F1F1F1" d="M428 647V0H128V1118H411L416 839H398Q442 979 531.5 1055.5Q621 1132 763 1132Q879 1132 965.5 1081.5Q1052 1031 1099.5 936.5Q1147 842 1147 711V0H847V659Q847 763 793.5 822.0Q740 881 645 881Q582 881 532.5 853.5Q483 826 455.5 774.0Q428 722 428 647Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 3898.2 1572)">
+        <path data-role="letter" data-char="k" data-index="5" fill="#F1F1F1" d="M400 327V688H445L811 1118H1158L675 557H604ZM128 0V1490H428V0ZM826 0 490 490 691 703 1179 0Z"/>
+      </g>
+  </svg>
+  <svg x="30.318" y="117.594" width="343.563" height="16.031" viewBox="0 0 32821.08 1532" overflow="visible">
+    <title>Bilink tagline vector outline 700</title>
+      <desc>Inter 700 uppercase CONNECTING THE DOTS converted with fontTools SVGPathPen, 0.22em tracking, and muted fill.</desc>
+      <metadata>{&quot;font&quot;:&quot;Inter&quot;,&quot;fontWeight&quot;:700,&quot;text&quot;:&quot;CONNECTING THE DOTS&quot;,&quot;unitsPerEm&quot;:2048,&quot;trackingEm&quot;:0.22,&quot;source&quot;:&quot;@fontsource/inter&quot;,&quot;outlineTool&quot;:&quot;fontTools.svgPathPen&quot;,&quot;fillRule&quot;:&quot;nonzero&quot;}</metadata>
+      <g transform="matrix(1 0 0 -1 -94 1510)">
+        <path data-role="letter" data-char="C" data-index="0" fill="#ACA69A" d="M786 -20Q588 -20 431.5 70.0Q275 160 184.5 331.0Q94 502 94 744Q94 987 185.0 1158.5Q276 1330 433.0 1420.0Q590 1510 786 1510Q913 1510 1022.5 1474.5Q1132 1439 1217.0 1371.0Q1302 1303 1356.0 1204.5Q1410 1106 1427 980H1118Q1108 1042 1079.5 1089.5Q1051 1137 1008.5 1170.5Q966 1204 911.0 1221.5Q856 1239 792 1239Q676 1239 588.5 1181.0Q501 1123 452.5 1012.5Q404 902 404 744Q404 583 453.0 473.0Q502 363 589.0 307.0Q676 251 791 251Q855 251 909.5 268.5Q964 286 1007.5 319.5Q1051 353 1079.5 401.0Q1108 449 1119 510H1428Q1416 406 1366.5 311.0Q1317 216 1235.0 141.0Q1153 66 1040.0 23.0Q927 -20 786 -20Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 1871.56 1510)">
+        <path data-role="letter" data-char="O" data-index="1" fill="#ACA69A" d="M789 -20Q592 -20 434.5 70.0Q277 160 185.5 331.0Q94 502 94 744Q94 987 185.5 1158.5Q277 1330 434.5 1420.0Q592 1510 789 1510Q987 1510 1144.0 1420.0Q1301 1330 1392.5 1158.5Q1484 987 1484 744Q1484 502 1392.5 331.0Q1301 160 1144.0 70.0Q987 -20 789 -20ZM789 251Q905 251 991.5 307.5Q1078 364 1126.0 474.5Q1174 585 1174 744Q1174 905 1126.0 1015.5Q1078 1126 991.5 1182.5Q905 1239 789 1239Q674 1239 587.0 1182.0Q500 1125 452.0 1014.5Q404 904 404 744Q404 585 452.0 475.0Q500 365 587.0 308.0Q674 251 789 251Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 3900.12 1510)">
+        <path data-role="letter" data-char="N" data-index="2" fill="#ACA69A" d="M135 0V1490H475L946 736Q982 678 1019.0 610.0Q1056 542 1094.5 459.0Q1133 376 1171 272H1140Q1133 355 1127.5 449.0Q1122 543 1118.0 629.0Q1114 715 1114 775V1490H1426V0H1085L657 684Q610 761 570.0 833.5Q530 906 486.5 993.5Q443 1081 383 1203H422Q428 1095 434.0 996.0Q440 897 443.5 816.5Q447 736 447 685V0Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 5911.68 1510)">
+        <path data-role="letter" data-char="N" data-index="3" fill="#ACA69A" d="M135 0V1490H475L946 736Q982 678 1019.0 610.0Q1056 542 1094.5 459.0Q1133 376 1171 272H1140Q1133 355 1127.5 449.0Q1122 543 1118.0 629.0Q1114 715 1114 775V1490H1426V0H1085L657 684Q610 761 570.0 833.5Q530 906 486.5 993.5Q443 1081 383 1203H422Q428 1095 434.0 996.0Q440 897 443.5 816.5Q447 736 447 685V0Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 7923.24 1510)">
+        <path data-role="letter" data-char="E" data-index="4" fill="#ACA69A" d="M135 0V1490H1132V1237H440V877H1080V628H440V253H1134V0Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 9617.8 1510)">
+        <path data-role="letter" data-char="C" data-index="5" fill="#ACA69A" d="M786 -20Q588 -20 431.5 70.0Q275 160 184.5 331.0Q94 502 94 744Q94 987 185.0 1158.5Q276 1330 433.0 1420.0Q590 1510 786 1510Q913 1510 1022.5 1474.5Q1132 1439 1217.0 1371.0Q1302 1303 1356.0 1204.5Q1410 1106 1427 980H1118Q1108 1042 1079.5 1089.5Q1051 1137 1008.5 1170.5Q966 1204 911.0 1221.5Q856 1239 792 1239Q676 1239 588.5 1181.0Q501 1123 452.5 1012.5Q404 902 404 744Q404 583 453.0 473.0Q502 363 589.0 307.0Q676 251 791 251Q855 251 909.5 268.5Q964 286 1007.5 319.5Q1051 353 1079.5 401.0Q1108 449 1119 510H1428Q1416 406 1366.5 311.0Q1317 216 1235.0 141.0Q1153 66 1040.0 23.0Q927 -20 786 -20Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 11583.36 1510)">
+        <path data-role="letter" data-char="T" data-index="6" fill="#ACA69A" d="M75 1237V1490H1292V1237H837V0H531V1237Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 13400.92 1510)">
+        <path data-role="letter" data-char="I" data-index="7" fill="#ACA69A" d="M440 1490V0H135V1490Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 14426.48 1510)">
+        <path data-role="letter" data-char="N" data-index="8" fill="#ACA69A" d="M135 0V1490H475L946 736Q982 678 1019.0 610.0Q1056 542 1094.5 459.0Q1133 376 1171 272H1140Q1133 355 1127.5 449.0Q1122 543 1118.0 629.0Q1114 715 1114 775V1490H1426V0H1085L657 684Q610 761 570.0 833.5Q530 906 486.5 993.5Q443 1081 383 1203H422Q428 1095 434.0 996.0Q440 897 443.5 816.5Q447 736 447 685V0Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 16438.04 1510)">
+        <path data-role="letter" data-char="G" data-index="9" fill="#ACA69A" d="M795 -20Q586 -20 428.5 72.5Q271 165 182.5 336.5Q94 508 94 743Q94 985 186.0 1156.5Q278 1328 435.0 1419.0Q592 1510 788 1510Q914 1510 1022.5 1473.5Q1131 1437 1215.5 1370.0Q1300 1303 1353.5 1211.5Q1407 1120 1423 1009H1113Q1097 1063 1068.5 1105.5Q1040 1148 999.5 1178.0Q959 1208 907.0 1223.5Q855 1239 793 1239Q678 1239 590.0 1181.5Q502 1124 453.0 1014.0Q404 904 404 746Q404 588 452.5 477.5Q501 367 589.0 309.0Q677 251 797 251Q905 251 982.0 290.0Q1059 329 1100.5 401.5Q1142 474 1142 571L1206 562H818V794H1438V608Q1438 412 1355.0 271.5Q1272 131 1127.0 55.5Q982 -20 795 -20Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 19361.16 1510)">
+        <path data-role="letter" data-char="T" data-index="11" fill="#ACA69A" d="M75 1237V1490H1292V1237H837V0H531V1237Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 21178.72 1510)">
+        <path data-role="letter" data-char="H" data-index="12" fill="#ACA69A" d="M135 0V1490H440V888H1089V1490H1395V0H1089V635H440V0Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 23159.28 1510)">
+        <path data-role="letter" data-char="E" data-index="13" fill="#ACA69A" d="M135 0V1490H1132V1237H440V877H1080V628H440V253H1134V0Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 25789.4 1510)">
+        <path data-role="letter" data-char="D" data-index="15" fill="#ACA69A" d="M659 0H273V263H644Q788 263 885.5 314.0Q983 365 1032.0 472.0Q1081 579 1081 746Q1081 912 1031.5 1018.5Q982 1125 885.5 1176.0Q789 1227 646 1227H266V1490H664Q888 1490 1049.5 1400.5Q1211 1311 1298.0 1144.5Q1385 978 1385 746Q1385 513 1298.0 346.0Q1211 179 1048.5 89.5Q886 0 659 0ZM440 1490V0H135V1490Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 27718.96 1510)">
+        <path data-role="letter" data-char="O" data-index="16" fill="#ACA69A" d="M789 -20Q592 -20 434.5 70.0Q277 160 185.5 331.0Q94 502 94 744Q94 987 185.5 1158.5Q277 1330 434.5 1420.0Q592 1510 789 1510Q987 1510 1144.0 1420.0Q1301 1330 1392.5 1158.5Q1484 987 1484 744Q1484 502 1392.5 331.0Q1301 160 1144.0 70.0Q987 -20 789 -20ZM789 251Q905 251 991.5 307.5Q1078 364 1126.0 474.5Q1174 585 1174 744Q1174 905 1126.0 1015.5Q1078 1126 991.5 1182.5Q905 1239 789 1239Q674 1239 587.0 1182.0Q500 1125 452.0 1014.5Q404 904 404 744Q404 585 452.0 475.0Q500 365 587.0 308.0Q674 251 789 251Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 29747.52 1510)">
+        <path data-role="letter" data-char="T" data-index="17" fill="#ACA69A" d="M75 1237V1490H1292V1237H837V0H531V1237Z"/>
+      </g>
+      <g transform="matrix(1 0 0 -1 31565.08 1510)">
+        <path data-role="letter" data-char="S" data-index="18" fill="#ACA69A" d="M681 -22Q502 -22 369.5 33.0Q237 88 163.0 196.0Q89 304 85 462H382Q388 387 427.0 336.5Q466 286 531.0 261.0Q596 236 678 236Q760 236 820.5 259.5Q881 283 915.0 326.0Q949 369 949 426Q949 477 918.5 511.5Q888 546 831.0 571.0Q774 596 692 615L528 656Q339 702 232.0 800.5Q125 899 125 1061Q125 1196 197.5 1297.0Q270 1398 396.5 1454.0Q523 1510 685 1510Q850 1510 973.0 1453.5Q1096 1397 1165.0 1296.5Q1234 1196 1236 1065H941Q933 1155 864.5 1204.0Q796 1253 682 1253Q605 1253 550.0 1231.0Q495 1209 466.5 1170.0Q438 1131 438 1081Q438 1026 471.0 989.5Q504 953 559.0 930.5Q614 908 676 893L811 860Q905 839 986.0 803.0Q1067 767 1128.0 714.5Q1189 662 1222.5 590.0Q1256 518 1256 424Q1256 289 1188.0 188.5Q1120 88 991.0 33.0Q862 -22 681 -22Z"/>
+      </g>
+  </svg>
+</svg>
